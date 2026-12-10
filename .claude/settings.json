@@ -1,0 +1,59 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm *)",
+      "Bash(git status*)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git branch*)",
+      "Bash(git checkout*)",
+      "Bash(git add*)",
+      "Bash(git commit*)",
+      "Bash(npx playwright *)",
+      "Bash(node scripts/*)"
+    ],
+    "deny": [
+      "Bash(rm -rf *)",
+      "Bash(git push --force*)",
+      "Bash(git reset --hard*)",
+      "Read(.env)",
+      "Read(.env.local)",
+      "Edit(pnpm-lock.yaml)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"const cmd = process.env.CLAUDE_TOOL_INPUT || ''; if (/git\\s+push\\s+--force|git\\s+reset\\s+--hard|rm\\s+-rf\\s+(?!\\/tmp)/.test(cmd)) { console.error('Blocked destructive command'); process.exit(2); }\""
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"const fs=require('fs'); if(fs.existsSync('package.json')) console.log('PostToolUse: run pnpm lint/format on changed files');\""
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"const fs=require('fs'); console.log(fs.existsSync('tsconfig.json') ? 'Stop hook: remember to run pnpm typecheck and update docs/ROADMAP.md' : 'Stop hook: update docs/ROADMAP.md');\""
+          }
+        ]
+      }
+    ]
+  }
+}

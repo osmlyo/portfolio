@@ -1,0 +1,6 @@
+{
+  "env": {
+    "GITHUB_TOKEN": "replace-with-local-token"
+  },
+  "model": "sonnet"
+}
