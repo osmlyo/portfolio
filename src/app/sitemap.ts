@@ -3,7 +3,7 @@ import { STUDIO_PROJECTS } from "@content/projects";
 import { routing } from "@/lib/i18n/routing";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://osmlyo.vercel.app";
   const entries: MetadataRoute.Sitemap = [];
 
   for (const locale of routing.locales) {

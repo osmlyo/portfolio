@@ -40,8 +40,24 @@ export async function generateMetadata({
       title: t("title"),
       description: t("description"),
       type: "website",
+      url: `https://osmlyo.vercel.app/${safeLocale}`,
+      siteName: "OSMLYO",
       locale: safeLocale === "az" ? "az_AZ" : "en_US",
-      images: [{ url: `/api/og?locale=${safeLocale}`, width: 1200, height: 630 }],
+      images: [
+        {
+          url: "https://osmlyo.vercel.app/og-cover.jpg",
+          width: 1200,
+          height: 630,
+          type: "image/jpeg",
+          alt: t("title"),
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: t("title"),
+      description: t("description"),
+      images: ["https://osmlyo.vercel.app/og-cover.jpg"],
     },
   };
 }

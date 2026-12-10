@@ -17,7 +17,7 @@ const oswald = Oswald({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://osmlyo.vercel.app"),
   title: {
     default: "Nurten Osmanova — 3D Artist",
     template: "%s · Nurten Osmanova",
