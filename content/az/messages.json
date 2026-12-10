@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Nurten Osmanova — 3D Rəssam",
+    "description": "Stilizə olunmuş personaj dizaynı, mühit sənəti və Blender üzrə 3D modelləşdirmə."
+  },
+  "nav": {
+    "skip": "Məzmuna keç",
+    "about": "Haqqımda",
+    "work": "İşlər",
+    "education": "Təhsil",
+    "skills": "Bacarıqlar",
+    "contact": "Əlaqə",
+    "openMenu": "Menyu",
+    "theme": "Temanı dəyiş"
+  },
+  "shader": {
+    "label": "Görünüş",
+    "final": "Porselen",
+    "clay": "Gil",
+    "wireframe": "Tor"
+  },
+  "hero": {
+    "eyebrow": "Nurten Osmanova · Frilans üçün açıq",
+    "headline": "3D personajlar və kinematoqrafik dünyalar.",
+    "subline": "Game Artist · Blender · Mühit Dizaynı · Hard Surface",
+    "ctaPrimary": "İşlərə Bax",
+    "ctaSecondary": "ArtStation"
+  },
+  "about": {
+    "headline": "Stilizə personajlar. Atmosferik dünyalar.",
+    "body": "Stilizə olunmuş personaj dizaynı, mühit sənəti və hard-surface modelləşdirməyə fokuslanan 3D və Game Artist-əm. Blender və Adobe Photoshop vasitəsilə təmiz topologiyadan prosedural teksturalara, Cycles və Eevee işıqlandırmasına qədər tam 3D səhnələr yaradıram.",
+    "body2": "Yaradıcılığım iki fərqli istiqamətin kəsişməsində formalaşır: Tətbiqi riyaziyyat və kibernetika (2023–2027) təhsili ilə yanaşı, Personaj Dizaynı və 3D Modelləşdirmə üzrə ixtisaslaşıram. Riyazi dəqiqlik və vizual hekayəçilik yaratdığım hər retro mühitdə, avtomobildə və personajda öz əksini tapır.",
+    "body3": "İstər yaş asfalt əksləri olan 1980-ci illər oyun mühitləri, istərsə də köhnəlmiş detallı hard-surface obyektlər olsun — məqsədim sadə geometriyadan yaddaqalan atmosfer və xarakter yaratmaqdır. Hal-hazırda frilans layihələrə və 3D əməkdaşlıqlara açığam."
+  },
+  "work": {
+    "headline": "Seçilmiş İşlər",
+    "subtitle": "ArtStation-da yayımlanıb.",
+    "inspectCta": "Layihəyə Bax",
+    "backToWork": "Bütün işlər",
+    "viewArtstation": "ArtStation-da Bax",
+    "toolsLabel": "Alətlər"
+  },
+  "education": {
+    "headline": "Təhsil",
+    "bsuInstitution": "BDU",
+    "bsuProgram": "Tətbiqi riyaziyyat və kibernetika",
+    "bsuDates": "2023 – 2027",
+    "bdaInstitution": "Design Academy",
+    "bdaProgram": "Personaj Dizaynı və 3D Modelləşdirmə",
+    "bdaDates": "2025 – İndiyədək"
+  },
+  "skills": {
+    "headline": "Bacarıqlar və Proqramlar"
+  },
+  "contact": {
+    "headline": "Əlaqə saxlayaq.",
+    "subtitle": "Frilans 3D personaj və mühit layihələrinə açığam.",
+    "nameLabel": "Ad",
+    "namePlaceholder": "Adınız",
+    "emailLabel": "E-poçt",
+    "emailPlaceholder": "siz@example.com",
+    "messageLabel": "Mesaj",
+    "messagePlaceholder": "Layihəniz haqqında qısaca yazın...",
+    "submit": "Göndər",
+    "sending": "Göndərilir...",
+    "successTitle": "Mesaj göndərildi.",
+    "successDesc": "Təşəkkürlər — tezliklə cavab veriləcək.",
+    "errorTitle": "Mesaj göndərilmədi",
+    "linkedin": "LinkedIn",
+    "artstation": "ArtStation"
+  },
+  "footer": {
+    "rights": "Nurten Osmanova",
+    "legal": "Məxfilik",
+    "top": "Yuxarı"
+  },
+  "command": {
+    "placeholder": "Axtar...",
+    "empty": "Nəticə yoxdur.",
+    "groupNav": "Bölmələr",
+    "group3d": "3D Görünüş",
+    "groupPrefs": "Görünüş"
+  },
+  "legal": {
+    "title": "Məxfilik",
+    "body": "İzləmə kukisi yoxdur. Əlaqə forması yalnız sizə cavab vermək üçün istifadə olunur."
+  },
+  "notFound": {
+    "title": "Səhifə tapılmadı",
+    "desc": "Axtardığınız səhifə mövcud deyil.",
+    "back": "Ana səhifə"
+  }
+}

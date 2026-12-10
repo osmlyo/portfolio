@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Nurten Osmanova — 3D Artist",
+    "description": "3D Artist focused on stylized character design, environment art, and hard-surface modeling in Blender."
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "about": "About",
+    "work": "Work",
+    "education": "Education",
+    "skills": "Skills",
+    "contact": "Contact",
+    "openMenu": "Menu",
+    "theme": "Switch theme"
+  },
+  "shader": {
+    "label": "Finish",
+    "final": "Porcelain",
+    "clay": "Clay",
+    "wireframe": "Wireframe"
+  },
+  "hero": {
+    "eyebrow": "Nurten Osmanova · Available for freelance",
+    "headline": "3D characters & cinematic worlds.",
+    "subline": "Game Artist · Blender · Environment Art · Hard Surface",
+    "ctaPrimary": "View Work",
+    "ctaSecondary": "ArtStation"
+  },
+  "about": {
+    "headline": "Stylized characters. Atmospheric worlds.",
+    "body": "I am a 3D & Game Artist focused on stylized character design, environment art, and hard-surface modeling. Proficient in Blender and Adobe Photoshop, I build complete 3D scenes from clean topology and procedural shading to dramatic Cycles and Eevee lighting.",
+    "body2": "My work combines two worlds: studying Applied Mathematics & Cybernetics (2023–2027) alongside specialized training in Character Design & 3D Modeling. That blend of mathematical structure and visual storytelling shapes every retro environment, vehicle, and character asset I create.",
+    "body3": "Whether crafting moody 1980s game environments with wet asphalt reflections or weathered hard-surface props, my goal is to turn raw geometry into tactile, memorable visual narratives. Currently open for freelance collaborations and 3D opportunities."
+  },
+  "work": {
+    "headline": "Selected Work",
+    "subtitle": "Published on ArtStation.",
+    "inspectCta": "View Project",
+    "backToWork": "All Work",
+    "viewArtstation": "View on ArtStation",
+    "toolsLabel": "Tools"
+  },
+  "education": {
+    "headline": "Education",
+    "bsuInstitution": "BSU",
+    "bsuProgram": "Applied Mathematics & Cybernetics",
+    "bsuDates": "2023 – 2027",
+    "bdaInstitution": "Design Academy",
+    "bdaProgram": "Character Design & 3D Modeling",
+    "bdaDates": "2025 – Present"
+  },
+  "skills": {
+    "headline": "Skills & Software"
+  },
+  "contact": {
+    "headline": "Let’s talk.",
+    "subtitle": "Available for freelance 3D character and environment projects.",
+    "nameLabel": "Name",
+    "namePlaceholder": "Your name",
+    "emailLabel": "Email",
+    "emailPlaceholder": "you@example.com",
+    "messageLabel": "Message",
+    "messagePlaceholder": "Tell me about your project...",
+    "submit": "Send",
+    "sending": "Sending...",
+    "successTitle": "Message sent.",
+    "successDesc": "Thank you — Nurten will reply soon.",
+    "errorTitle": "Could not send message",
+    "linkedin": "LinkedIn",
+    "artstation": "ArtStation"
+  },
+  "footer": {
+    "rights": "Nurten Osmanova",
+    "legal": "Privacy",
+    "top": "Top"
+  },
+  "command": {
+    "placeholder": "Search...",
+    "empty": "No results.",
+    "groupNav": "Sections",
+    "group3d": "3D Finish",
+    "groupPrefs": "Appearance"
+  },
+  "legal": {
+    "title": "Privacy",
+    "body": "No tracking cookies. Messages sent via the contact form are used only to respond to you."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "desc": "The page you are looking for does not exist.",
+    "back": "Home"
+  }
+}

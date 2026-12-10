@@ -1,0 +1,76 @@
+{
+  "name": "Nurten Osmanova",
+  "headline": "3D Artist · Stylized Character Design & Environment Art",
+  "location": "Baku, Azerbaijan",
+  "summary": "3D Artist focused on stylized character design and environment art. Proficient in Blender for modeling, texturing, and lighting. Dedicated to creating high-quality 3D assets and immersive visual storytelling.",
+  "experience": [],
+  "education": [
+    {
+      "institution": "Baku State University",
+      "program": "Applied Mathematics and Cybernetics (Tətbiqi riyaziyyat və kibernetika)",
+      "startDate": "2023",
+      "endDate": "2027",
+      "current": true,
+      "url": "https://www.linkedin.com/school/18366993/",
+      "skills": []
+    },
+    {
+      "institution": "Baku Design Academy",
+      "program": "Character Design & 3D Modeling",
+      "startDate": "2025-12",
+      "current": true,
+      "url": "https://www.linkedin.com/school/68630650/",
+      "skills": ["3D"]
+    }
+  ],
+  "skills": [
+    { "name": "3D Modeling", "nameEn": "3D Modeling", "nameAz": "3D Modelləşdirmə", "category": "3d" },
+    { "name": "Environment Art", "nameEn": "Environment Art", "nameAz": "Mühit Dizaynı", "category": "3d" },
+    { "name": "Hard Surface Modeling", "nameEn": "Hard Surface Modeling", "nameAz": "Hard Surface Modelləşdirmə", "category": "3d" },
+    { "name": "Lighting & Composition", "nameEn": "Lighting & Composition", "nameAz": "İşıqlandırma və Kompozisiya", "category": "graphics" },
+    { "name": "Texturing", "nameEn": "Texturing", "nameAz": "Teksturalaşdırma", "category": "3d" },
+    { "name": "Cycles / Eevee", "nameEn": "Cycles / Eevee", "nameAz": "Cycles / Eevee", "category": "software" },
+    { "name": "Blender", "nameEn": "Blender", "nameAz": "Blender", "category": "software" },
+    { "name": "Adobe Photoshop", "nameEn": "Adobe Photoshop", "nameAz": "Adobe Photoshop", "category": "software" },
+    { "name": "Character Animation", "nameEn": "Character Animation", "nameAz": "Personaj Animasiyası", "category": "animation", "endorsements": 2 },
+    { "name": "Computer Graphics", "nameEn": "Computer Graphics", "nameAz": "Kompüter Qrafikası", "category": "graphics", "endorsements": 2 }
+  ],
+  "projects": [
+    {
+      "slug": "cinematic-motel-night-scene",
+      "title": "Cinematic Motel Night Scene",
+      "category": "Retro Environment & Hard Surface",
+      "year": "2026",
+      "summary": "1980s retro-inspired 3D game environment and cinematic night scene blending thriller atmosphere, hard surface vehicle modeling, neon lighting, and procedural shading in Blender.",
+      "tools": ["Blender", "Cycles", "Hard Surface", "Lighting"],
+      "imageUrl": "https://cdnb.artstation.com/p/assets/images/images/103/204/697/large/nurten-osmanova-asset.webp?1791953081",
+      "externalUrl": "https://osmlyo.artstation.com/projects/b00azE",
+      "verified": true
+    },
+    {
+      "slug": "retro-sony-walkman",
+      "title": "1980s Retro Sony Walkman",
+      "category": "Hard Surface 3D Asset",
+      "year": "2026",
+      "summary": "Detailed hard-surface 3D prop study of a weathered 1980s Sony Walkman crafted in Blender with PBR edge wear, metallic grain, and studio lighting.",
+      "tools": ["Blender", "Hard Surface", "Texturing"],
+      "imageUrl": "https://cdna.artstation.com/p/assets/images/images/103/204/218/large/nurten-osmanova-asset.webp?1791951117",
+      "externalUrl": "https://osmlyo.artstation.com/projects/Y88aqb",
+      "verified": true
+    }
+  ],
+  "certifications": [],
+  "languages": [],
+  "links": [
+    { "label": "ArtStation", "url": "https://osmlyo.artstation.com/", "platform": "artstation" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/nurten-osmanova/", "platform": "linkedin" },
+    { "label": "Email", "url": "mailto:nurtenosmanova242@gmail.com", "platform": "email" }
+  ],
+  "achievements": [],
+  "testimonials": [],
+  "meta": {
+    "sourceRetrievedAt": "2026-12-09",
+    "followersCount": 953,
+    "connectionsLabel": "500+"
+  }
+}
