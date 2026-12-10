@@ -1,0 +1,288 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-fg: var(--fg);
+  --color-fg-muted: var(--fg-muted);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-fg: var(--accent-fg);
+  --color-cta-yellow: var(--cta-yellow);
+  --color-cta-yellow-fg: var(--cta-yellow-fg);
+  --color-clay: var(--clay);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+
+  --font-display: var(--font-oswald), var(--font-inter), sans-serif;
+  --font-sans: var(--font-inter), -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+}
+
+@layer base {
+  html {
+    background-color: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans);
+    scroll-behavior: auto;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scrollbar-width: thin;
+    scrollbar-color: color-mix(in oklch, var(--fg-muted) 40%, transparent) transparent;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: color-mix(in oklch, var(--fg-muted) 35%, transparent);
+    border-radius: 9999px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+    transition: background-color 200ms ease;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--accent);
+    background-clip: content-box;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--fg);
+    overflow-x: hidden;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: var(--radius-sm);
+  }
+}
+
+.font-poster {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: -0.015em;
+  line-height: 0.94;
+}
+
+.text-hero {
+  font-size: clamp(2.75rem, 6.2vw, 5.25rem);
+  line-height: 0.96;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+.text-h1 {
+  font-size: clamp(2.25rem, 4.6vw, 4rem);
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+.text-h2 {
+  font-size: clamp(1.5rem, 2.8vw, 2.35rem);
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+  font-weight: 600;
+}
+
+.floating-pill {
+  background: color-mix(in oklch, var(--surface-elevated) 84%, transparent);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border: 1px solid color-mix(in oklch, var(--border) 80%, transparent);
+}
+
+.apple-card {
+  background: color-mix(in oklch, var(--surface) 90%, transparent);
+  border: 1px solid color-mix(in oklch, var(--border) 75%, transparent);
+}
+
+.glass-panel {
+  background: color-mix(in oklch, var(--surface-elevated) 86%, transparent);
+  backdrop-filter: saturate(160%) blur(18px);
+  -webkit-backdrop-filter: saturate(160%) blur(18px);
+  border: 1px solid color-mix(in oklch, var(--border) 75%, transparent);
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 54s linear infinite;
+}
+
+.marquee-poster {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  font-weight: 700;
+  line-height: 0.78;
+  letter-spacing: -0.055em;
+  display: inline-block;
+  transform: scaleY(1.32);
+  transform-origin: center;
+}
+
+/* Aaron Iker ZEPLzxM-inspired expanding dotted-chevron CTA button (OKLCH themed) */
+@keyframes cta-dots-wave {
+  from {
+    background-position-x: 100%;
+  }
+  to {
+    background-position-x: 0%;
+  }
+}
+
+.aaron-cta {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 46px;
+  padding: 2px 22px 2px 60px;
+  border-radius: 10px;
+  background-color: var(--fg);
+  color: var(--bg);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  user-select: none;
+  text-decoration: none;
+  box-shadow: 0 10px 26px -12px color-mix(in oklch, var(--fg) 45%, transparent);
+  transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 300ms ease;
+}
+
+.aaron-cta:hover,
+.aaron-cta:focus-visible {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 32px -10px color-mix(in oklch, var(--cta-yellow) 65%, transparent);
+}
+
+.aaron-cta:active {
+  transform: translateY(0) scale(0.985);
+}
+
+.aaron-cta-arrow {
+  position: absolute;
+  left: 2px;
+  top: 2px;
+  bottom: 2px;
+  width: 48px;
+  border-radius: 8px;
+  overflow: hidden;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.36) 0%,
+      rgba(255, 255, 255, 0) 78%
+    ),
+    var(--cta-yellow);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.48),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.28),
+    0 4px 14px color-mix(in oklch, var(--fg) 22%, transparent);
+  transition: width 320ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.aaron-cta:hover .aaron-cta-arrow,
+.aaron-cta:focus-visible .aaron-cta-arrow {
+  width: calc(100% - 4px);
+}
+
+.aaron-cta-dots {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 100%;
+  height: 16px;
+  transform: translate(-50%, -50%);
+  mask-image: linear-gradient(
+    to right,
+    transparent 10px,
+    black 18px,
+    black calc(100% - 18px),
+    transparent calc(100% - 10px)
+  );
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 10px,
+    black 18px,
+    black calc(100% - 18px),
+    transparent calc(100% - 10px)
+  );
+}
+
+.aaron-cta-dots::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  /* Repeating pixel-dotted right chevron pattern (zero external CDN dependency) */
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='16' viewBox='0 0 22 16'%3E%3Cg fill='%23000'%3E%3Ccircle cx='7' cy='2' r='1.35'/%3E%3Ccircle cx='10' cy='5' r='1.35'/%3E%3Ccircle cx='13' cy='8' r='1.35'/%3E%3Ccircle cx='10' cy='11' r='1.35'/%3E%3Ccircle cx='7' cy='14' r='1.35'/%3E%3C/g%3E%3C/svg%3E");
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='16' viewBox='0 0 22 16'%3E%3Cg fill='%23000'%3E%3Ccircle cx='7' cy='2' r='1.35'/%3E%3Ccircle cx='10' cy='5' r='1.35'/%3E%3Ccircle cx='13' cy='8' r='1.35'/%3E%3Ccircle cx='10' cy='11' r='1.35'/%3E%3Ccircle cx='7' cy='14' r='1.35'/%3E%3C/g%3E%3C/svg%3E");
+  mask-repeat: repeat-x;
+  -webkit-mask-repeat: repeat-x;
+  mask-position: center center;
+  -webkit-mask-position: center center;
+  background-image: linear-gradient(
+    to right,
+    color-mix(in oklch, var(--cta-yellow-fg) 22%, transparent) 0%,
+    var(--cta-yellow-fg) 48%,
+    color-mix(in oklch, var(--cta-yellow-fg) 22%, transparent) 100%
+  );
+  background-size: 200% 100%;
+  animation: cta-dots-wave 1.8s linear infinite;
+}
+
+.aaron-cta-label {
+  position: relative;
+  z-index: 1;
+  transition: opacity 220ms ease;
+}
+
+.aaron-cta:hover .aaron-cta-label,
+.aaron-cta:focus-visible .aaron-cta-label {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
